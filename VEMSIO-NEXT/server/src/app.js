@@ -5,6 +5,7 @@ import morgan from 'morgan';
 import { env } from './config/env.js';
 import healthRoutes from './routes/healthRoutes.js';
 import contactRoutes from './routes/contactRoutes.js';
+import teamRoutes from './routes/teamRoutes.js';
 import { errorHandler, notFoundHandler } from './middleware/errors.js';
 
 export function createApp() {
@@ -15,6 +16,7 @@ export function createApp() {
     if (!origin || env.CLIENT_ORIGINS.includes(origin)) return callback(null, true);
     return callback(new Error('Origin is not allowed by CORS'));
   } }));
+  app.use('/api/team', teamRoutes);
   app.use(express.json({ limit: '20kb' }));
   app.use(morgan(env.LOG_LEVEL === 'debug' ? 'dev' : 'combined'));
   app.use('/api/health', healthRoutes);

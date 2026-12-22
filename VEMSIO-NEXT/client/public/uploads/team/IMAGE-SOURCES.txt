@@ -1,0 +1,7 @@
+﻿Demo employee portrait assets (illustrative profiles)
+
+- team-leadership.jpg: https://unsplash.com/photos/portrait-photography-of-man-wearing-black-suit-jacket-sgZX15Da8YE (Shipman Northcutt)
+- team-field-operations.jpg: https://unsplash.com/photos/woman-on-focus-photography-SJvDxw0azqw (Christina @ wocintechchat.com M)
+- team-spatial-delivery.jpg: https://unsplash.com/photos/a-man-smiling-for-the-camera-N8lRH2uxih4 (The Connected Narrative)
+
+Portraits are used only for illustrative demo profiles. Replace them with approved VEMSIO employee photos in /admin/team/.

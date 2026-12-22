@@ -1,0 +1,59 @@
+[
+  {
+    "image": "",
+    "imageFile": "team-leadership.jpg",
+    "id": "team-leadership",
+    "demo": false,
+    "role": "Project Director",
+    "name": "Arun Mehta",
+    "updatedAt": 1797936606999,
+    "active": true,
+    "bio": "Leads survey planning, client coordination and delivery quality across aerial mapping, scanning and engineering data projects."
+  },
+  {
+    "image": "",
+    "imageFile": "team-field-operations.jpg",
+    "id": "team-field-operations",
+    "demo": true,
+    "role": "Survey Engineer",
+    "name": "Priya Nair",
+    "updatedAt": 1797936606999,
+    "active": true,
+    "bio": "Plans and captures field observations with GNSS, total station, UAV and terrestrial scanning workflows for dependable project data."
+  },
+  {
+    "image": "",
+    "imageFile": "team-spatial-delivery.jpg",
+    "id": "team-spatial-delivery",
+    "demo": true,
+    "role": "GIS Specialist",
+    "name": "Karthik Raman",
+    "updatedAt": 1797936606999,
+    "active": true,
+    "bio": "Transforms imagery, measurements and point clouds into practical maps, models and clear project-ready spatial information."
+  },
+  {
+    "id": "e991e68c-7559-4473-82c4-ffbfa9ab8fd7",
+    "name": "jhj",
+    "role": "jjj",
+    "bio": "jjj",
+    "active": true,
+    "demo": false,
+    "image": "",
+    "imageFile": "e991e68c-7559-4473-82c4-ffbfa9ab8fd7.jpg",
+    "order": 3,
+    "updatedAt": 1797936839549
+  },
+  {
+    "id": "bca0fca1-ea16-4ca2-beaf-c5588317c23a",
+    "name": "kannan",
+    "role": "software",
+    "bio": "good",
+    "active": true,
+    "demo": false,
+    "image": "",
+    "imageFile": "bca0fca1-ea16-4ca2-beaf-c5588317c23a.jpg",
+    "order": 4,
+    "updatedAt": 1797936827387
+  }
+]

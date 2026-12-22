@@ -1,13 +1,11 @@
-import { useEffect, useRef, useState } from 'react';
+﻿import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowUpRight, Camera, Check, Globe2, Layers3, Mail, MapPin, Mountain, Phone, Ruler, Scan } from 'lucide-react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import './About.css';
 import AboutStory from './AboutStory.jsx';
-import { A11y, Autoplay } from 'swiper/modules';
-import { Swiper, SwiperSlide } from 'swiper/react';
-import 'swiper/css';
+import TeamCarousel from '../../components/TeamCarousel.jsx';
 
 gsap.registerPlugin(ScrollTrigger);
 const ASSETS = {
@@ -316,60 +314,25 @@ function Capabilities() {
   );
 }
 
-const demoTeam = [
-  { role: 'Project leadership', detail: 'Project planning, coordination and client communication.', image: '/images/gallery/unsplash-36.jpg', alt: 'Construction team at work, illustrative stock image' },
-  { role: 'Field operations', detail: 'Survey capture and field data collection for spatial projects.', image: '/images/gallery/unsplash-37.jpg', alt: 'Worker carrying out a task on site, illustrative stock image' },
-  { role: 'Spatial delivery', detail: 'Mapping, point-cloud processing and geospatial deliverables.', image: '/images/gallery/unsplash-39.jpg', alt: 'Construction worker inspecting a site, illustrative stock image' },
-];
-
 function Team() {
-  return (
-    <section className="about-team" id="about-team">
-      <div className="about-team-heading">
-        <div>
-          <span className="about-section-eyebrow">THE PEOPLE BEHIND THE WORK</span>
-          <h2>Knowledge moves<br /><em>through people.</em></h2>
-        </div>
-        <p>Leadership, field operations and technical expertise work together to support geospatial projects. These role cards use stock visuals for the demo; the live VEMSIO site does not publish verified employee profiles.</p>
-      </div>
-      <Swiper
-        modules={[A11y, Autoplay]}
-        slidesPerView={1.08}
-        spaceBetween={14}
-        loop
-        speed={650}
-        autoplay={{ delay: 4200, disableOnInteraction: false, pauseOnMouseEnter: true }}
-        breakpoints={{ 600: { slidesPerView: 2 }, 1020: { slidesPerView: 3 } }}
-        className="about-team-swiper"
-        aria-label="Illustrative VEMSIO team roles"
-      >
-        {demoTeam.map((person, index) => (
-          <SwiperSlide key={person.role}>
-            <article className="about-team-card">
-              <figure><img src={person.image} alt={person.alt} loading={index === 0 ? 'eager' : 'lazy'} /><span>DEMO VISUAL · NOT A VEMSIO STAFF PHOTO</span></figure>
-              <div className="about-team-card-copy"><small>ROLE / {String(index + 1).padStart(2, '0')}</small><h3>{person.role}</h3><p>{person.detail}</p></div>
-            </article>
-          </SwiperSlide>
-        ))}
-      </Swiper>
-    </section>
-  );
+  return <TeamCarousel variant="about" />;
 }
+
 function Contact() {
   return (
     <section className="about-contact">
       <div className="about-contact-heading">
         <span className="about-section-eyebrow">HAVE A PROJECT IN MIND?</span>
         <h2>
-          Letâ€™s see
+          LetÃ¢â‚¬â„¢s see
           <br />
-          <em>whatâ€™s possible.</em>
+          <em>whatÃ¢â‚¬â„¢s possible.</em>
         </h2>
       </div>
 
       <div className="about-contact-content">
         <p>
-          Tell us what you are working on. Letâ€™s explore how geospatial
+          Tell us what you are working on. LetÃ¢â‚¬â„¢s explore how geospatial
           information can help you move forward.
         </p>
 
@@ -423,6 +386,7 @@ export default function About() {
   return (
     <main className="about-page" ref={root}>
       <AboutStory />
+      <Team />
       <section className="about-facts" aria-label="VEMSIO company figures">
         <span className="about-section-eyebrow">VEMSIO / COMPANY PROFILE</span>
         <div className="about-facts-grid">
@@ -434,8 +398,11 @@ export default function About() {
       </section>
       <div data-about-reveal><Principles /></div>
       <div data-about-reveal><Capabilities /></div>
-      <div data-about-reveal><Team /></div>
       <Contact />
     </main>
   );
 }
+
+
+
+

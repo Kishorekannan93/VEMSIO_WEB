@@ -7,6 +7,8 @@ const envSchema = z.object({
   CLIENT_ORIGIN: z.string().trim().min(1).default('http://localhost:5173'),
   MONGODB_URI: z.string().optional().default('').refine(value => !value || /^mongodb(\+srv)?:\/\//i.test(value), 'MONGODB_URI must use mongodb:// or mongodb+srv://'),
   JWT_SECRET: z.string().optional().default(''),
+  ADMIN_PASSWORD: z.string().optional().default(''),
+  ADMIN_SESSION_SECRET: z.string().optional().default(''),
   LOG_LEVEL: z.enum(['debug', 'info', 'warn', 'error']).default('info'),
 });
 

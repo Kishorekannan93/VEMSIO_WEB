@@ -1,4 +1,4 @@
-
+﻿
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { A11y, Autoplay } from 'swiper/modules';
@@ -6,6 +6,7 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import { photoArchive } from '../Products/photoArchive.js';
 import TestimonialRail from '../../components/TestimonialRail.jsx';
+import TeamCarousel from '../../components/TeamCarousel.jsx';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -118,7 +119,7 @@ function HomeHero() {
       <div className="home-hero-content container">
         <div className="home-hero-copy">
           <span className="home-eyebrow hero-eyebrow">
-            GEOSPATIAL MAPPING · CHENNAI, INDIA
+            GEOSPATIAL MAPPING Â· CHENNAI, INDIA
           </span>
 
           <h1>
@@ -126,14 +127,8 @@ function HomeHero() {
             <br />
             <span>in new detail.</span>
           </h1>
-
           <p>
-            From aerial imagery and LiDAR to GIS, 3D modelling and BIM/CAD, VEMSIO brings the physical
-            site into a clearer digital view.
-          </p>
-          <p>
-            We connect measurements, mapped features and built-environment data to help project teams
-            understand existing conditions and move from survey to planning with confidence.
+            From aerial imagery and LiDAR to GIS, 3D modelling and BIM/CAD, VEMSIO turns site data into clear information for confident project decisions.
           </p>
 
           <div className="home-hero-actions">
@@ -151,7 +146,7 @@ function HomeHero() {
 
         <div className="home-hero-bottom">
           <span>GEOSPATIAL INTELLIGENCE</span>
-          <span>CAPTURE · PROCESS · DELIVER</span>
+          <span>CAPTURE Â· PROCESS Â· DELIVER</span>
         </div>
       </div>
     </section>
@@ -605,7 +600,7 @@ function VisualGallery() {
                 <Link className="home-gallery-slide" to="/products/" aria-label={`View all product gallery images. Preview: ${photo.label}`}>
                   <img src={photo.src} alt={photo.label} loading={index < 2 ? 'eager' : 'lazy'} />
                   <span className="home-gallery-number">VISUAL / {String(index + 1).padStart(2, '0')}</span>
-                  <span className="home-gallery-caption">{photo.label}<small>Photo: {photo.credit} · View full gallery</small></span>
+                  <span className="home-gallery-caption">{photo.label}<small>Photo: {photo.credit} Â· View full gallery</small></span>
                 </Link>
               </SwiperSlide>
             ))}
@@ -665,7 +660,11 @@ export default function Home() {
       <VisualGallery />
       <HomeContact />
       <TestimonialRail context='Home visitors' />
+      <TeamCarousel variant="home" />
 
     </article>
   );
 }
+
+
+

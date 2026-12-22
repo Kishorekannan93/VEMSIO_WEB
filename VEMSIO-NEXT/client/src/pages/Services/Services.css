@@ -676,3 +676,108 @@
   }
 
 }
+
+/* Capabilities page typography and palette follow the shared service detail system. */
+.services-page .services-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(3.8rem, 7.4vw, 7.2rem);
+  line-height: .94;
+  letter-spacing: -.065em;
+}
+.services-page .services-hero h1 em {
+  color: #fff;
+  background: none;
+  font-family: inherit;
+  font-style: normal;
+  font-weight: inherit;
+  -webkit-text-fill-color: #fff;
+}
+.services-page .services-hero .lead {
+  font-family: var(--font-body);
+  font-size: clamp(16px, 1.35vw, 19px);
+  line-height: 1.75;
+}
+.services-page .capability-index-heading h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2.7rem, 4.8vw, 5rem);
+  line-height: 1.02;
+  letter-spacing: -.055em;
+}
+.services-page .capability-index-heading .lead {
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: var(--type-body);
+  line-height: 1.75;
+}
+.services-page .capability-row-text h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2vw, 1.8rem);
+  letter-spacing: -.05em;
+}
+.services-page .capability-row-text p {
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.services-page .capability-row:hover .capability-row-text h3,
+.services-page .capability-row:focus-visible .capability-row-text h3 {
+  color: #fff;
+  -webkit-text-fill-color: #fff;
+}
+@media (max-width: 680px) {
+  .services-page .services-hero h1 {
+    font-size: clamp(3.35rem, 12vw, 5.1rem);
+    line-height: .96;
+  }
+  .services-page .capability-index-heading h2 {
+    font-size: clamp(2.5rem, 9vw, 3.7rem);
+  }
+  .services-page .capability-row-text p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+}
+@media (max-width: 380px) {
+  .services-page .services-hero h1 { font-size: 3.1rem; }
+  .services-page .capability-row-text p { font-size: 13px; }
+}
+
+/* Capabilities only: match the service-detail gold title and shared type scale. */
+.services-page .services-hero h1 em {
+  color: transparent;
+  background: linear-gradient(110deg, #9d7a37, #e7d39a 43%, #b3914a 72%, #f1e3bc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: Georgia, serif;
+  font-style: normal;
+  font-weight: 400;
+}
+.services-page .capability-index-heading h2 {
+  font-size: clamp(2.7rem, 4.6vw, 4.8rem);
+  line-height: 1;
+  letter-spacing: -.055em;
+}
+.services-page .capability-index-heading h2 em {
+  color: var(--emerald);
+  font-family: var(--font-display);
+  font-style: normal;
+}
+.services-page .capability-row-text h3 {
+  font-size: clamp(1.25rem, 2.1vw, 1.8rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -.05em;
+}
+.services-page .capability-row-text p {
+  color: #526257;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.services-page .capability-row-link { font-size: 12px; font-weight: 800; }
+@media (max-width: 680px) {
+  .services-page .capability-index-heading h2 { font-size: clamp(2.4rem, 8.8vw, 3.6rem); }
+  .services-page .capability-row-text h3 { font-size: 1.35rem; }
+  .services-page .capability-row-text p { font-size: 14px; }
+}

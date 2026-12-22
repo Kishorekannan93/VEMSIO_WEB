@@ -157,11 +157,11 @@ function DeliverablesSection() {
     '/images/spatial-plan.jpg', '/images/road-design-map.jpg',
   ];
   const imageCredits = [
-    'Aerial construction survey · Guillherme Schneider / Unsplash',
-    'Urban site overview · Eduard Delputte / Unsplash',
-    'Construction detail · Justin Biv / Unsplash',
-    'Illustrative VEMSIO building elevation', 'Supplied spatial plan illustration',
-    'Supplied road design illustration',
+    // 'Aerial construction survey · Guillherme Schneider / Unsplash',
+    // 'Urban site overview · Eduard Delputte / Unsplash',
+    // 'Construction detail · Justin Biv / Unsplash',
+    // 'Illustrative VEMSIO building elevation', 'Supplied spatial plan illustration',
+    // 'Supplied road design illustration',
   ];
   const imageSources = [
     'https://unsplash.com/photos/aerial-photography-of-construction-site-CJK1s0Cd0fU',
@@ -200,7 +200,7 @@ function DeliverablesSection() {
                   <div className="product-gallery-caption">
                     <span className="deliverable-index">0{index + 1} / {item.service}</span>
                     <h3>{item.title}</h3><p>{item.text}</p>
-                    <Link to={item.href} aria-label={`View ${item.service} details`}>Explore this capability <ArrowRight size={17} /></Link>
+                    <Link to={item.href} aria-label={`View ${item.service} details`}><ArrowRight size={17} /></Link>
                   </div>
                 </article>
               </SwiperSlide>
@@ -212,7 +212,7 @@ function DeliverablesSection() {
             <button className="gallery-next" type="button" aria-label="Next image"><ArrowRight size={19} /></button>
           </div>
         </div>
-        <p className="source-note">The first three photographs are editorial images from Unsplash, credited above and used under its Unsplash License. These images illustrate geospatial contexts and are not VEMSIO client projects. Other images are supplied service illustrations.</p>
+        
       </div>
     </section>
   );

@@ -1,5 +1,5 @@
-import { lazy, Suspense } from 'react';
-import { Route, Routes } from 'react-router-dom';
+﻿import { lazy, Suspense } from 'react';
+import { Navigate, Route, Routes } from 'react-router-dom';
 
 const Home = lazy(() => import('../pages/Home/Home.jsx'));
 const About = lazy(() => import('../pages/About/About.jsx'));
@@ -13,11 +13,14 @@ const BIMCAD = lazy(() => import('../pages/BIMCAD/BIMCAD.jsx'));
 const Products = lazy(() => import('../pages/Products/Products.jsx'));
 const Contact = lazy(() => import('../pages/Contact/Contact.jsx'));
 const NotFound = lazy(() => import('../pages/NotFound/NotFound.jsx'));
+const AdminTeam = lazy(() => import('../pages/AdminTeam/AdminTeam.jsx'));
 
 export default function AppRoutes() {
   return (
-    <Suspense fallback={<div className="loading container" role="status">Loading page…</div>}>
+    <Suspense fallback={<div className="loading container" role="status">Loading pageâ€¦</div>}>
       <Routes>
+        <Route path="/admin" element={<Navigate to="/admin/team/" replace />} />
+        <Route path="/admin/team/" element={<AdminTeam />} />
         <Route path="/" element={<Home />} />
         <Route path="/about/" element={<About />} />
         <Route path="/services/" element={<Services />} />
@@ -34,3 +37,5 @@ export default function AppRoutes() {
     </Suspense>
   );
 }
+
+

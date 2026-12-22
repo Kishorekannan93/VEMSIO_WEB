@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+﻿import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
@@ -20,6 +20,8 @@ function ScrollTop() {
 }
 
 export default function App() {
+  const { pathname } = useLocation();
+  const isAdminPage = pathname.startsWith('/admin/');
   return (
     <>
       <IntroLoader />
@@ -28,14 +30,17 @@ export default function App() {
         Skip to content
       </a>
       <ScrollTop />
-      <Header />
+      {isAdminPage ? null : <Header />}
       <Seo />
       <TextMotion />
       <main id="main">
         <AppRoutes />
       </main>
-      <Footer />
-      <FloatingSupport />
+      {!isAdminPage && <Footer />}
+      {!isAdminPage && <FloatingSupport />}
     </>
   );
 }
+
+
+

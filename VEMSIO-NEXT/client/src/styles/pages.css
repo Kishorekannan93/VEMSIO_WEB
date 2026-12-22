@@ -305,3 +305,233 @@ main#main article.service-page .service-hero-index,main#main article.service-pag
   .home-page .home-hero-actions { align-items:center; }
   .home-page .home-hero-actions .btn { max-width:100%; }
 }
+
+
+
+/* Unified primary hero title scale and gold accent across the main site. */
+#main .home-page .home-hero h1,
+#main .products-page .products-hero h1,
+#main .services-page .services-hero h1,
+#main article.service-page .service-hero h1 {
+  color: #f8f8f2 !important;
+  font-size: clamp(3.8rem, 7.4vw, 7.2rem) !important;
+  line-height: .94;
+  letter-spacing: -.065em;
+  text-wrap: balance;
+}
+#main .home-page .home-hero h1 span,
+#main .products-page .products-hero h1 em,
+#main .services-page .services-hero h1 em {
+  color: #e8d6a4 !important;
+}
+@media (max-width: 1024px) {
+  #main .home-page .home-hero h1,
+  #main .products-page .products-hero h1,
+  #main .services-page .services-hero h1,
+  #main article.service-page .service-hero h1 {
+    font-size: clamp(3rem, 7vw, 4.5rem) !important;
+  }
+}
+@media (max-width: 680px) {
+  #main .home-page .home-hero h1,
+  #main .products-page .products-hero h1,
+  #main .services-page .services-hero h1,
+  #main article.service-page .service-hero h1 {
+    max-width: 100%;
+    font-size: clamp(1.5rem, 8vw, 3.2rem) !important;
+    line-height: 1;
+    letter-spacing: -.055em;
+    overflow-wrap: anywhere;
+  }
+  #main .home-page .home-hero h1 { line-height: .98; }
+  #main .cta-band { width: 100%; min-width: 0; gap: 22px; padding: 27px 20px; }
+  #main .cta-band > div { width: 100%; min-width: 0; }
+  #main .cta-band h2 { max-width: 100%; font-size: clamp(1.6rem, 8vw, 3rem) !important; line-height: 1.02; overflow-wrap: anywhere; }
+  #main .cta-band p { max-width: 100%; font-size: 15px; line-height: 1.55; }
+  #main .cta-band > .btn { max-width: 100%; white-space: normal; }
+}
+@media (max-width: 380px) {
+  #main .home-page .home-hero h1,
+  #main .products-page .products-hero h1,
+  #main .services-page .services-hero h1,
+  #main article.service-page .service-hero h1 { font-size: clamp(1.4rem, 7.6vw, 2rem) !important; }
+}
+
+/* Keep the footer logo itself clean, without a surrounding plate. */
+.footer .footer-brand { padding: 0; border: 0; background: transparent; }
+
+/* Match the non-About hero typography to the approved About title treatment. */
+#main .home-page .home-hero h1,
+#main .products-page .products-hero h1,
+#main .services-page .services-hero h1,
+#main article.service-page .service-hero h1 {
+  color: #123d2b !important;
+  font-family: var(--font-display), Georgia, serif !important;
+  font-size: clamp(4rem, 8.3vw, 8.3rem) !important;
+  font-weight: 650;
+  line-height: .86;
+  letter-spacing: -.09em;
+  text-wrap: balance;
+}
+#main .home-page .home-hero h1 span,
+#main .products-page .products-hero h1 em,
+#main .services-page .services-hero h1 em {
+  color: #76977c !important;
+  font-family: var(--font-display), Georgia, serif !important;
+  font-weight: 400;
+  font-style: italic;
+}
+@media (max-width: 1024px) {
+  #main .home-page .home-hero h1,
+  #main .products-page .products-hero h1,
+  #main .services-page .services-hero h1,
+  #main article.service-page .service-hero h1 {
+    font-size: clamp(3.2rem, 8.7vw, 6rem) !important;
+  }
+}
+@media (max-width: 680px) {
+  #main .home-page .home-hero h1,
+  #main .products-page .products-hero h1,
+  #main .services-page .services-hero h1,
+  #main article.service-page .service-hero h1 {
+    max-width: 100%;
+    font-size: clamp(2.55rem, 10vw, 4.3rem) !important;
+    line-height: .9;
+    letter-spacing: -.075em;
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 390px) {
+  #main .home-page .home-hero h1,
+  #main .products-page .products-hero h1,
+  #main .services-page .services-hero h1,
+  #main article.service-page .service-hero h1 {
+    font-size: clamp(2.15rem, 8.8vw, 2.7rem) !important;
+  }
+}
+
+/* Exact About hero title palette and bold display treatment for other heroes. */
+#main .home-page .home-hero h1,
+#main .products-page .products-hero h1,
+#main .services-page .services-hero h1,
+#main article.service-page .service-hero h1 {
+  color: #f8f8f2 !important;
+  font-family: var(--font-display) !important;
+  font-size: clamp(4rem, 8.3vw, 8.3rem) !important;
+  font-weight: 750 !important;
+  line-height: .9;
+  letter-spacing: -.075em;
+  text-wrap: balance;
+}
+#main .home-page .home-hero h1 span,
+#main .products-page .products-hero h1 em,
+#main .services-page .services-hero h1 em {
+  color: #d7bd78 !important;
+  font-family: var(--font-display) !important;
+  font-weight: 750 !important;
+  font-style: normal !important;
+}
+@media (max-width: 1024px) {
+  #main .home-page .home-hero h1,
+  #main .products-page .products-hero h1,
+  #main .services-page .services-hero h1,
+  #main article.service-page .service-hero h1 {
+    font-size: clamp(3.2rem, 8.7vw, 6rem) !important;
+  }
+}
+@media (max-width: 680px) {
+  #main .home-page .home-hero h1,
+  #main .products-page .products-hero h1,
+  #main .services-page .services-hero h1,
+  #main article.service-page .service-hero h1 {
+    max-width: 100%;
+    font-size: clamp(2.55rem, 10vw, 4.3rem) !important;
+    line-height: .92;
+    letter-spacing: -.065em;
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 390px) {
+  #main .home-page .home-hero h1,
+  #main .products-page .products-hero h1,
+  #main .services-page .services-hero h1,
+  #main article.service-page .service-hero h1 {
+    font-size: clamp(2.15rem, 8.8vw, 2.7rem) !important;
+  }
+}
+
+/* Site section headings follow Home's ink and VEMSIO green system. */
+#main .products-page .product-section-heading h2,
+#main .products-page .product-mosaic-heading h2,
+#main .services-page .capability-index-heading h2,
+#main .contact-page .contact-details h2,
+#main .contact-page .contact-form-heading h2,
+#main .contact-page .contact-location-copy h2,
+#main article.service-page .service-overview h2,
+#main article.service-page .service-method-intro h2,
+#main article.service-page .related-heading h2 {
+  color: #17271e !important;
+  font-family: var(--font-display) !important;
+  font-size: clamp(36px, 4.5vw, 64px) !important;
+  font-weight: 650 !important;
+  line-height: 1.04 !important;
+  letter-spacing: -.065em !important;
+}
+#main .products-page .product-section-heading h2 em,
+#main .products-page .product-mosaic-heading h2 em,
+#main .services-page .capability-index-heading h2 em,
+#main .contact-page .contact-details h2 em,
+#main .contact-page .contact-form-heading h2 em,
+#main .contact-page .contact-location-copy h2 em,
+#main article.service-page .service-overview h2 em,
+#main article.service-page .service-method-intro h2 em,
+#main article.service-page .related-heading h2 em {
+  color: #08783c !important;
+  background: none !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: #08783c !important;
+  font-family: inherit !important;
+  font-weight: inherit !important;
+  font-style: normal !important;
+}
+@media (max-width: 760px) {
+  #main .products-page .product-section-heading h2,
+  #main .products-page .product-mosaic-heading h2,
+  #main .services-page .capability-index-heading h2,
+  #main .contact-page .contact-details h2,
+  #main .contact-page .contact-form-heading h2,
+  #main .contact-page .contact-location-copy h2,
+  #main article.service-page .service-overview h2,
+  #main article.service-page .service-method-intro h2,
+  #main article.service-page .related-heading h2 {
+    font-size: clamp(36px, 9vw, 54px) !important;
+    line-height: 1.04 !important;
+  }
+}
+
+/* Product page: keep headings inside narrow phone layouts. */
+@media (max-width: 390px) {
+  #main .products-page .product-section-heading h2,
+  #main .products-page .product-mosaic-heading h2 {
+    font-size: clamp(1.55rem, 8.2vw, 2rem) !important;
+    line-height: 1.04 !important;
+    letter-spacing: -.055em !important;
+    overflow-wrap: anywhere;
+  }
+  #main .products-page .product-gallery-caption h3 {
+    max-width: 100%;
+    font-size: clamp(1.55rem, 8.2vw, 2rem) !important;
+    line-height: 1.04 !important;
+    letter-spacing: -.055em !important;
+    overflow-wrap: anywhere;
+  }
+  #main .products-page .product-gallery-caption {
+    right: 18px;
+    left: 18px;
+    max-width: calc(100% - 36px);
+  }
+  #main .products-page .product-gallery-caption p {
+    font-size: 14px;
+    line-height: 1.55;
+  }
+}
