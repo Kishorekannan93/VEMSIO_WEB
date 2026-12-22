@@ -128,6 +128,9 @@ function HomeHero() {
             <span>in new detail.</span>
           </h1>
           <p>
+            Transforming complex geospatial data into meaningful insights through advanced mapping, precision technology, and intelligent digital solutions. We help businesses see beyond boundaries and make smarter decisions.
+          </p>
+          <p>
             From aerial imagery and LiDAR to GIS, 3D modelling and BIM/CAD, VEMSIO turns site data into clear information for confident project decisions.
           </p>
 

@@ -324,9 +324,9 @@ function Contact() {
       <div className="about-contact-heading">
         <span className="about-section-eyebrow">HAVE A PROJECT IN MIND?</span>
         <h2>
-          LetÃ¢â‚¬â„¢s see
+          Let see the impossible 
           <br />
-          <em>whatÃ¢â‚¬â„¢s possible.</em>
+          <em>we make the possible.</em>
         </h2>
       </div>
 

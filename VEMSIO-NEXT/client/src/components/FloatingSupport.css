@@ -27,3 +27,6 @@
 @keyframes support-float { 50% { transform:translateY(-2px) rotate(-3deg); } }
 @media(max-width:520px) { .floating-support { right:14px; bottom:14px; gap:8px; } .support-fab { width:54px; height:54px; } .whatsapp-fab { width:44px; height:44px; } .support-panel { bottom:68px; } }
 @media(prefers-reduced-motion:reduce) { .support-fab,.whatsapp-fab,.support-bot-face,.support-quick-links a svg,.support-panel { transition:none; animation:none; } }
+@media (max-width: 520px) {
+  .floating-support { bottom: 76px; }
+}
