@@ -1,0 +1,28 @@
+{
+  "name": "vemsio-next",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=22.13.0", "npm": ">=10.0.0" },
+  "scripts": {
+    "dev": "concurrently --kill-others -n CLIENT,API -c green,blue \"npm:dev:client\" \"npm:dev:server\"",
+    "dev:client": "npm run dev --workspace client",
+    "dev:server": "npm run dev --workspace server",
+    "build": "npm run build --workspace client",
+    "preview": "npm run preview --workspace client",
+    "server": "npm run start --workspace server",
+    "server:dev": "npm run dev --workspace server",
+    "test": "npm run test --workspace client && npm run test --workspace server",
+    "test:e2e": "playwright test",
+    "lint": "eslint client/src server/src scripts",
+    "setup": "node scripts/setup.js",
+    "verify": "node scripts/verify-project.js",
+    "check:env": "node scripts/check-env.js"
+  },
+  "workspaces": ["client", "server"],
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "concurrently": "10.1.0",
+    "eslint": "10.17.0"
+  }
+}

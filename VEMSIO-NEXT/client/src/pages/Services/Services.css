@@ -1,0 +1,678 @@
+
+/* ==========================================================================
+   VEMSIO — SERVICES PAGE
+   ========================================================================== */
+
+
+/* ==========================================================================
+   SERVICES HERO
+   ========================================================================== */
+
+.services-page .services-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: calc(100svh - var(--nav-height));
+  overflow: hidden;
+  color: #fff;
+  background: #082b1d url('/images/gallery-aerial-construction.jpg')
+    center / cover no-repeat;
+}
+
+.services-page .services-hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(100deg, #041a12e8, #062719a8 55%, #07190f63),
+    linear-gradient(0deg, #04180ed0, transparent 62%);
+  content: '';
+}
+
+.services-page .services-hero-grid {
+  min-height: calc(100svh - var(--nav-height) - 48px);
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  align-items: center;
+  padding: 50px 24px 80px;
+}
+
+.services-page .services-hero-grid > div:first-child {
+  width: min(900px, 100%);
+  text-align: center;
+}
+
+.services-page .services-hero .service-breadcrumb {
+  justify-content: center;
+  margin-bottom: 30px;
+  color: #e2d09b;
+}
+
+.services-page .services-hero .eyebrow {
+  color: #dfca8a;
+}
+
+.services-page .services-hero h1 {
+  max-width: 900px;
+  margin: 24px auto;
+  color: #fff;
+  font-size: clamp(3.8rem, 7.7vw, 7.4rem);
+  line-height: .93;
+  text-wrap: balance;
+}
+
+.services-page .services-hero h1 em {
+  background: linear-gradient(
+    110deg,
+    #9d7a37,
+    #e7d39a 43%,
+    #b3914a 72%,
+    #f1e3bc
+  );
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: Georgia, serif;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.services-page .services-hero .lead {
+  max-width: 700px;
+  margin: 0 auto 24px;
+  color: #fffde0d9;
+  font-size: clamp(16px, 1.35vw, 19px);
+  line-height: 1.75;
+}
+
+.services-page .services-hero-art {
+  display: none;
+}
+
+.services-page .services-hero-foot {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 15px max(44px, calc((100vw - 1320px) / 2));
+  border-top: 1px solid #c5a45a77;
+  color: #eee3bf;
+  font: 8px var(--font-mono);
+  letter-spacing: .12em;
+}
+
+
+/* ==========================================================================
+   CAPABILITY INDEX
+   ========================================================================== */
+
+.services-page .capability-index {
+  background: #fff;
+}
+
+.services-page .capability-index-heading {
+  display: grid;
+  grid-template-columns: 1fr .72fr;
+  align-items: end;
+  gap: 60px;
+  margin-bottom: 45px;
+}
+
+.services-page .capability-index-heading h2 {
+  margin: 19px 0 0;
+  font-size: clamp(3.2rem, 5.8vw, 6.2rem);
+}
+
+.services-page .capability-index-heading h2 em {
+  color: var(--emerald);
+  font-style: normal;
+}
+
+.services-page .capability-index-heading .lead {
+  margin: 0 0 5px;
+}
+
+.services-page .capability-list {
+  width: 100%;
+  border-top: 1px solid rgba(16, 34, 25, .15);
+}
+
+
+/* ==========================================================================
+   SERVICE ROW — DESKTOP
+   Layout: TEXT | IMAGE | ARROW
+   ========================================================================== */
+
+.services-page .capability-row {
+  position: relative;
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(480px, 42%)
+    42px;
+
+  grid-template-areas: "text image arrow";
+
+  align-items: center;
+  gap: clamp(24px, 3vw, 48px);
+
+  width: 100%;
+  min-height: 230px;
+  padding: 30px 20px;
+
+  box-sizing: border-box;
+  overflow: hidden;
+
+  border-bottom: 1px solid rgba(16, 34, 25, .15);
+
+  color: #14271c;
+  background: #fff;
+  text-decoration: none;
+
+  transition:
+    background-color .3s ease,
+    color .3s ease;
+}
+
+
+/* Explicit child positioning */
+
+.services-page .capability-row-no {
+  display: none !important;
+}
+
+.services-page .capability-row-text {
+  grid-area: text;
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+
+.services-page .capability-row-image {
+  grid-area: image;
+  position: relative;
+  display: block;
+
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+
+  height: 210px !important;
+  min-height: 210px !important;
+
+  justify-self: stretch !important;
+  align-self: center;
+
+  margin: 0;
+  padding: 0;
+
+  overflow: hidden;
+  border-radius: 3px;
+  background: #edf2ed;
+}
+
+.services-page .capability-row-arrow {
+  grid-area: arrow;
+  justify-self: center;
+  align-self: center;
+
+  display: grid;
+  place-items: center;
+
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+
+  border: 1px solid rgba(16, 34, 25, .18);
+  border-radius: 50%;
+
+  color: var(--emerald);
+  background: transparent;
+
+  transition:
+    color .25s ease,
+    background .25s ease,
+    border-color .25s ease,
+    transform .25s ease;
+}
+
+
+/* ==========================================================================
+   SERVICE TEXT
+   ========================================================================== */
+
+.services-page .capability-row-text .eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+
+  color: var(--emerald);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  line-height: 1.5;
+}
+
+.services-page .capability-row-text h3 {
+  margin: 8px 0 11px;
+
+  color: #14271c;
+  font-size: clamp(27px, 2.4vw, 36px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -.045em;
+
+  overflow-wrap: break-word;
+}
+
+.services-page .capability-row-text p {
+  max-width: 590px;
+  margin: 0;
+
+  color: #64746a;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.services-page .capability-row-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: 13px;
+
+  color: var(--emerald);
+  font-size: 12px;
+  font-weight: 800;
+
+  transition: color .25s ease;
+}
+
+
+/* ==========================================================================
+   SERVICE IMAGE
+   ========================================================================== */
+
+.services-page .capability-row-image img {
+  position: absolute !important;
+  inset: 0 !important;
+
+  display: block !important;
+
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: none !important;
+
+  height: 100% !important;
+  min-height: 100% !important;
+  max-height: none !important;
+
+  object-fit: cover !important;
+  object-position: center !important;
+
+  transition: transform .65s ease;
+}
+
+.services-page .capability-row-image > span {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+
+  max-width: calc(100% - 20px);
+  padding: 7px 9px;
+
+  overflow: hidden;
+  color: #fff;
+  background: rgba(7, 35, 21, .78);
+
+  font: 8px var(--font-mono);
+  letter-spacing: .1em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* ==========================================================================
+   DESKTOP HOVER
+   ========================================================================== */
+
+.services-page .capability-row:hover,
+.services-page .capability-row:focus-visible {
+  color: #fff;
+  background: #073b26;
+}
+
+.services-page .capability-row:hover .capability-row-text,
+.services-page .capability-row:hover .capability-row-text *,
+.services-page .capability-row:focus-visible .capability-row-text,
+.services-page .capability-row:focus-visible .capability-row-text * {
+  color: #fff;
+  -webkit-text-fill-color: #fff;
+}
+
+.services-page .capability-row:hover .capability-row-text .eyebrow,
+.services-page .capability-row:focus-visible .capability-row-text .eyebrow {
+  color: #a9e7c1;
+  -webkit-text-fill-color: #a9e7c1;
+}
+
+.services-page .capability-row:hover .capability-row-link,
+.services-page .capability-row:focus-visible .capability-row-link {
+  color: #b5ebc9;
+  -webkit-text-fill-color: #b5ebc9;
+}
+
+.services-page .capability-row:hover .capability-row-image img,
+.services-page .capability-row:focus-visible .capability-row-image img {
+  transform: scale(1.045);
+}
+
+.services-page .capability-row:hover .capability-row-text h3,
+.services-page .capability-row:focus-visible .capability-row-text h3 {
+  color: #fff;
+}
+
+.services-page .capability-row:hover .capability-row-text p,
+.services-page .capability-row:focus-visible .capability-row-text p {
+  color: #dce9df;
+}
+
+.services-page .capability-row:hover .capability-row-text .eyebrow,
+.services-page .capability-row:focus-visible .capability-row-text .eyebrow {
+  color: #a9e7c1;
+}
+
+.services-page .capability-row:hover .capability-row-link,
+.services-page .capability-row:focus-visible .capability-row-link {
+  color: #b5ebc9;
+}
+
+.services-page .capability-row:hover .capability-row-arrow,
+.services-page .capability-row:focus-visible .capability-row-arrow {
+  color: #073b26;
+  background: #a9e7c1;
+  border-color: #a9e7c1;
+  transform: translate(2px, -2px);
+}
+
+
+/* ==========================================================================
+   CAPABILITY NOTE
+   ========================================================================== */
+
+.services-page .capability-note {
+  max-width: 720px;
+  margin: 26px 0 0;
+}
+
+
+/* ==========================================================================
+   LARGE DESKTOP
+   ========================================================================== */
+
+@media (min-width: 1400px) {
+
+  .services-page .capability-row {
+    min-height: 245px;
+
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(520px, 42%)
+      42px;
+
+    gap: 48px;
+    padding: 32px 22px;
+  }
+
+  .services-page .capability-row-image {
+    width: 100% !important;
+    height: 230px !important;
+    min-height: 230px !important;
+  }
+
+}
+
+
+/* ==========================================================================
+   TABLET
+   ========================================================================== */
+
+@media (max-width: 1100px) {
+
+  .services-page .capability-index-heading {
+    gap: 35px;
+  }
+
+  .services-page .capability-row {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(300px, 40%)
+      36px;
+
+    gap: 22px;
+    min-height: 205px;
+    padding: 25px 12px;
+  }
+
+  .services-page .capability-row-image {
+    width: 100% !important;
+    height: 165px !important;
+    min-height: 165px !important;
+  }
+
+  .services-page .capability-row-text h3 {
+    font-size: clamp(25px, 3vw, 32px);
+  }
+
+  .services-page .capability-row-text p {
+    font-size: 13px;
+  }
+
+}
+
+
+@media (max-width: 900px) {
+
+  .services-page .services-hero h1 {
+    font-size: clamp(3.5rem, 8vw, 5.8rem);
+  }
+
+  .services-page .capability-index-heading {
+    grid-template-columns: 1fr .8fr;
+    gap: 25px;
+  }
+
+  .services-page .capability-row {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(260px, 38%)
+      34px;
+
+    gap: 18px;
+    min-height: 190px;
+    padding: 22px 10px;
+  }
+
+  .services-page .capability-row-image {
+    width: 100% !important;
+    height: 150px !important;
+    min-height: 150px !important;
+  }
+
+  .services-page .capability-row-text h3 {
+    font-size: clamp(23px, 3.2vw, 29px);
+  }
+
+}
+
+
+/* ==========================================================================
+   MOBILE
+   ========================================================================== */
+
+@media (max-width: 680px) {
+
+  /* Hero */
+
+  .services-page .services-hero-grid {
+    min-height: calc(100svh - var(--nav-height));
+    padding: 55px 18px 65px;
+  }
+
+  .services-page .services-hero h1 {
+    font-size: clamp(3.4rem, 12vw, 5.2rem);
+  }
+
+  .services-page .services-hero .lead {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .services-page .services-hero-foot {
+    padding-inline: 20px;
+    font-size: 7px;
+  }
+
+
+  /* Heading */
+
+  .services-page .capability-index-heading {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+
+  .services-page .capability-index-heading h2 {
+    font-size: clamp(3rem, 11vw, 4.8rem);
+  }
+
+
+  /* Mobile row layout */
+
+  .services-page .capability-row {
+    grid-template-columns: minmax(0, 1fr) 34px;
+    grid-template-areas:
+      "text arrow"
+      "image image";
+
+    gap: 0 12px;
+
+    min-height: 0;
+    padding: 24px 4px;
+
+    overflow: hidden;
+  }
+
+  .services-page .capability-row-text {
+    grid-area: text;
+    min-width: 0;
+  }
+
+  .services-page .capability-row-text .eyebrow {
+    margin-bottom: 5px;
+    font-size: 8px;
+  }
+
+  .services-page .capability-row-text h3 {
+    margin: 8px 0;
+
+    font-size: clamp(23px, 6.5vw, 29px);
+    line-height: 1.15;
+    letter-spacing: -.035em;
+
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  .services-page .capability-row-text p {
+    max-width: 100%;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .services-page .capability-row-link {
+    margin-top: 10px;
+    font-size: 11px;
+  }
+
+  .services-page .capability-row-image {
+    grid-area: image;
+
+    width: 100% !important;
+    height: clamp(145px, 43vw, 205px) !important;
+    min-height: 0 !important;
+
+    margin-top: 17px;
+  }
+
+  .services-page .capability-row-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+
+  .services-page .capability-row-arrow {
+    grid-area: arrow;
+    justify-self: center;
+    align-self: center;
+
+    width: 32px;
+    height: 32px;
+  }
+
+  .services-page .capability-row:hover,
+  .services-page .capability-row:focus-visible {
+    padding-inline: 4px;
+  }
+
+}
+
+
+/* ==========================================================================
+   SMALL PHONES
+   ========================================================================== */
+
+@media (max-width: 380px) {
+
+  .services-page .services-hero h1 {
+    font-size: 3.2rem;
+  }
+
+  .services-page .capability-row {
+    padding-block: 20px;
+  }
+
+  .services-page .capability-row-text h3 {
+    font-size: 22px;
+  }
+
+  .services-page .capability-row-text p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .services-page .capability-row-image {
+    height: 145px !important;
+  }
+
+  .services-page .capability-row-arrow {
+    width: 30px;
+    height: 30px;
+  }
+
+}
+
+
+/* ==========================================================================
+   ACCESSIBILITY
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .services-page .capability-row,
+  .services-page .capability-row-image img,
+  .services-page .capability-row-arrow {
+    transition: none;
+  }
+
+}

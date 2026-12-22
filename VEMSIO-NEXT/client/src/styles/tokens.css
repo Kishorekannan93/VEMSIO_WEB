@@ -1,0 +1,36 @@
+:root {
+  --forest-deep: #073B26;
+  --forest: #075C31;
+  --emerald: #08783C;
+  --lime: #D9EBDD;
+  --green-soft: #EAF2E9;
+  --orange: #B47735;
+  --copper: #C5A45A;
+  --amber: #E8D6A4;
+  --gold: #C5A45A;
+  --gold-light: #E8D6A4;
+  --gold-deep: #8C6D2D;
+  --copper-dark: #88702E;
+  --peach: #EAF2E9;
+  --paper: #F5F7F3;
+  --white: #FFFFFF;
+  --ink: #17271E;
+  --muted: #657269;
+  --border: #E1E8E1;
+  --font-display: 'Space Grotesk', 'Arial Narrow', sans-serif;
+  --font-body: 'Manrope', Arial, sans-serif;
+  --type-page-title: clamp(3.75rem, 7vw, 6.75rem);
+  --type-section: clamp(2.65rem, 4.5vw, 4.5rem);
+  --type-card: clamp(1.35rem, 2vw, 1.75rem);
+  --type-body: clamp(1rem, 1.08vw, 1.125rem);
+  --type-caption: 0.8125rem;
+  --font-mono: 'DM Mono', monospace;
+  --content: 1320px;
+  --space-section: clamp(4.75rem, 9vw, 8.8rem);
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --shadow: 0 24px 70px rgba(16, 34, 25, .12);
+  --nav-height: 96px;
+  --ease: cubic-bezier(.2,.75,.2,1);
+}

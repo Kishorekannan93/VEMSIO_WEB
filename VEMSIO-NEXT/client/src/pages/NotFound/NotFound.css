@@ -1,0 +1,62 @@
+/* ==========================================================================
+   VEMSIO — Not Found (404) Page Styles (scoped under .not-found-page)
+   ========================================================================== */
+
+.not-found-page .not-found {
+  position: relative;
+  min-height: calc(78svh - var(--nav-height));
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: clamp(85px, 12vw, 150px) 0;
+  background: radial-gradient(ellipse at 77% 48%, rgba(8, 120, 60, 0.08), transparent 29%), #f1f5f0;
+}
+
+.not-found-page .not-found::after {
+  position: absolute;
+  top: 50%;
+  right: -120px;
+  width: 520px;
+  height: 520px;
+  border: 1px solid rgba(8, 120, 60, 0.13);
+  border-radius: 50%;
+  box-shadow: 0 0 0 38px rgba(8, 120, 60, 0.03), 0 0 0 82px rgba(8, 120, 60, 0.022);
+  content: '';
+  transform: translateY(-50%);
+}
+
+.not-found-page .not-found .container {
+  position: relative;
+  z-index: 1;
+}
+
+.not-found-page .not-found h1 {
+  max-width: 900px;
+  margin: 24px 0;
+  font-size: clamp(3.7rem, 8.4vw, 8rem);
+}
+
+.not-found-page .not-found .lead {
+  margin-bottom: 24px;
+}
+
+.not-found-page .not-found .btn {
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .not-found-page .not-found {
+    min-height: 65svh;
+    padding-block: 85px;
+  }
+
+  .not-found-page .not-found h1 {
+    font-size: clamp(3.6rem, 13vw, 5.3rem);
+  }
+
+  .not-found-page .not-found::after {
+    right: -260px;
+    width: 420px;
+    height: 420px;
+  }
+}

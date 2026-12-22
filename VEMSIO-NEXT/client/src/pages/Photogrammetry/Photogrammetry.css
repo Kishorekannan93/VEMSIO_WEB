@@ -1,0 +1,590 @@
+
+/* ==========================================================================
+   VEMSIO — Photogrammetry Page Styles
+   ========================================================================== */
+
+.service-page-photogrammetry {
+  --service-accent: #08783c;
+}
+
+/* ==========================================================================
+   HERO SECTION — UPDATED
+   ========================================================================== */
+
+.service-page-photogrammetry .service-hero {
+  position: relative;
+  min-height: calc(100svh - var(--nav-height, 90px));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  background: #f2f6f1;
+  isolation: isolate;
+}
+
+.service-page-photogrammetry .service-hero::before {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse at 80% 40%, rgba(8,120,60,.07), transparent 37%),
+    linear-gradient(115deg, #fff 0%, #f3f7f2 100%);
+  content: '';
+}
+
+.service-page-photogrammetry .service-hero-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  align-items: center;
+  gap: clamp(40px, 6vw, 90px);
+  width: 100%;
+  padding-block: clamp(35px, 5vh, 65px);
+}
+
+.service-page-photogrammetry .service-hero-copy {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+}
+
+.service-page-photogrammetry .service-hero .service-breadcrumb {
+  margin-bottom: 28px;
+}
+
+.service-page-photogrammetry .service-hero .eyebrow {
+  color: #64776a;
+}
+
+.service-page-photogrammetry .service-hero .eyebrow::before {
+  background: var(--service-accent);
+}
+
+.service-page-photogrammetry .service-hero h1 {
+  max-width: 720px;
+  margin: 20px 0 18px;
+  font-size: clamp(3.5rem, 6.3vw, 6.5rem);
+  line-height: .98;
+  letter-spacing: -.065em;
+}
+
+.service-page-photogrammetry .service-hero .lead {
+  max-width: 600px;
+  margin-bottom: 25px;
+  font-size: clamp(15px, 1.2vw, 18px);
+  line-height: 1.65;
+}
+
+.service-page-photogrammetry .service-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 23px;
+}
+
+.service-page-photogrammetry .service-hero-index {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: clamp(30px, 4vh, 48px);
+  padding-top: 13px;
+  border-top: 1px solid rgba(16,34,25,.13);
+  color: #718276;
+  font: 8px var(--font-mono);
+  letter-spacing: .12em;
+}
+
+.service-page-photogrammetry .service-hero-index span:last-child {
+  color: var(--copper-dark);
+}
+
+.service-page-photogrammetry .service-hero-media {
+  position: relative;
+  min-width: 0;
+  padding: 10px 18px 25px 0;
+  perspective: 1000px;
+}
+
+.service-page-photogrammetry .service-hero-media::before {
+  position: absolute;
+  z-index: 4;
+  top: 15%;
+  left: -12px;
+  width: 24px;
+  height: 70%;
+  border: 1px solid rgba(8,120,60,.25);
+  border-right: 0;
+  content: '';
+  pointer-events: none;
+}
+
+.service-page-photogrammetry .service-hero-media > .visual {
+  height: clamp(360px, 42vw, 540px);
+  min-height: 0;
+  border: 7px solid white;
+  box-shadow: 0 30px 80px rgba(16,34,25,.15);
+  transform: rotateY(-5deg) rotateZ(1deg);
+}
+
+.service-page-photogrammetry .service-hero-media > .visual .visual-label {
+  bottom: 20px;
+}
+
+.service-page-photogrammetry .service-media-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 2px 0;
+  color: #708175;
+  font: 7px var(--font-mono);
+  letter-spacing: .08em;
+}
+
+.service-page-photogrammetry .service-media-caption span:first-child {
+  max-width: 80%;
+}
+
+.service-page-photogrammetry .service-media-stamp {
+  position: absolute;
+  z-index: 5;
+  right: -5px;
+  bottom: 10px;
+  display: grid;
+  place-items: center;
+  gap: 2px;
+  width: 75px;
+  height: 75px;
+  border: 1px solid rgba(8,120,60,.2);
+  border-radius: 50%;
+  color: #6a7f70;
+  background: #fff;
+  box-shadow: 0 10px 25px rgba(16,34,25,.09);
+  transform: rotate(8deg);
+}
+
+.service-page-photogrammetry .service-media-stamp span {
+  font: 6px var(--font-mono);
+  letter-spacing: .13em;
+}
+
+.service-page-photogrammetry .service-media-stamp b {
+  color: var(--service-accent);
+  font: 600 22px var(--font-display);
+}
+
+.service-page-photogrammetry .service-hero-ruler {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 13px max(44px, calc((100vw - 1320px)/2));
+  border-top: 1px solid rgba(16,34,25,.11);
+  color: #738479;
+  font: 8px var(--font-mono);
+  letter-spacing: .1em;
+}
+
+.service-page-photogrammetry .service-hero-ruler i {
+  width: 35px;
+  height: 1px;
+  background: var(--service-accent);
+}
+
+.service-page-photogrammetry .service-hero-ruler span:last-child {
+  margin-left: auto;
+}
+
+/* ==========================================================================
+   OVERVIEW — UNCHANGED
+   ========================================================================== */
+
+.service-page-photogrammetry .service-overview {
+  padding: clamp(70px,8vw,112px) 0;
+  background: white;
+}
+
+.service-page-photogrammetry .service-overview-grid {
+  display: grid;
+  grid-template-columns: 90px 1fr .72fr;
+  align-items: start;
+  gap: clamp(30px,5vw,75px);
+}
+
+.service-page-photogrammetry .service-overview-no {
+  padding-top: 6px;
+  color: var(--service-accent);
+  font: 500 16px var(--font-mono);
+}
+
+.service-page-photogrammetry .service-overview-no span {
+  color: #819087;
+  font-size: 9px;
+}
+
+.service-page-photogrammetry .service-overview h2 {
+  margin: 18px 0 0;
+  font-size: clamp(2.7rem,4.8vw,5rem);
+}
+
+.service-page-photogrammetry .service-overview h2 em {
+  color: var(--service-accent);
+  font-style: normal;
+}
+
+.service-page-photogrammetry .service-overview-grid > p {
+  max-width: 475px;
+  margin: 42px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* ==========================================================================
+   METHOD — UNCHANGED
+   ========================================================================== */
+
+.service-page-photogrammetry .service-method {
+  padding: clamp(75px,9vw,125px) 0;
+  background: #f0f5ee;
+}
+
+.service-page-photogrammetry .service-method-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: clamp(50px,9vw,135px);
+}
+
+.service-page-photogrammetry .service-method-intro h2 {
+  margin: 22px 0;
+  font-size: clamp(2.9rem,4.7vw,5.2rem);
+}
+
+.service-page-photogrammetry .service-method-intro .lead {
+  font-size: 14px;
+}
+
+.service-page-photogrammetry .service-steps {
+  border-top: 1px solid rgba(16,34,25,.15);
+}
+
+.service-page-photogrammetry .service-step {
+  display: grid;
+  grid-template-columns: 44px 1fr 22px;
+  align-items: start;
+  gap: 17px;
+  padding: 23px 0;
+  border-bottom: 1px solid rgba(16,34,25,.15);
+}
+
+.service-page-photogrammetry .service-step-no {
+  padding-top: 4px;
+  color: var(--service-accent);
+  font: 10px var(--font-mono);
+}
+
+.service-page-photogrammetry .service-step h3 {
+  margin: 0 0 7px;
+  font-size: clamp(1.35rem,2vw,1.8rem);
+}
+
+.service-page-photogrammetry .service-step p {
+  max-width: 540px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.service-page-photogrammetry .step-arrow {
+  margin-top: 3px;
+  color: #819087;
+  transition: transform .22s, color .22s;
+}
+
+.service-page-photogrammetry .service-step:hover .step-arrow {
+  transform: translate(3px,3px);
+  color: var(--service-accent);
+}
+
+/* ==========================================================================
+   RELATED SERVICES — UNCHANGED
+   ========================================================================== */
+
+.service-page-photogrammetry .service-related {
+  padding: clamp(75px,9vw,125px) 0;
+  background: white;
+}
+
+.service-page-photogrammetry .related-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 35px;
+}
+
+.service-page-photogrammetry .related-heading h2 {
+  margin: 18px 0 0;
+  font-size: clamp(2.7rem,4.6vw,4.8rem);
+}
+
+.service-page-photogrammetry .related-links {
+  border-top: 1px solid rgba(16,34,25,.15);
+}
+
+.service-page-photogrammetry .related-links a {
+  position: relative;
+  display: grid;
+  grid-template-columns: .9fr 1.2fr 32px 35px;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 3px;
+  border-bottom: 1px solid rgba(16,34,25,.15);
+  transition: padding .25s var(--ease), background .2s;
+}
+
+.service-page-photogrammetry .related-links a:hover {
+  padding-inline: 12px;
+  background: #f7faf6;
+}
+
+.service-page-photogrammetry .related-links span {
+  color: #718276;
+  font: 8px var(--font-mono);
+  letter-spacing: .08em;
+}
+
+.service-page-photogrammetry .related-links b {
+  font: 600 clamp(1.2rem,2.3vw,2rem) var(--font-display);
+  letter-spacing: -.05em;
+}
+
+.service-page-photogrammetry .related-links i {
+  color: var(--service-accent);
+  font-style: normal;
+  font-size: 19px;
+}
+
+.service-page-photogrammetry .related-links small {
+  color: #839187;
+  font: 8px var(--font-mono);
+}
+
+/* ==========================================================================
+   VISUAL ANIMATION — UNCHANGED
+   ========================================================================== */
+
+.service-page-photogrammetry .service-scene-photogrammetry .visual-image {
+  animation: photogrammetry-orbit 22s ease-in-out infinite alternate;
+}
+
+.service-page-photogrammetry .service-scene-photogrammetry .geo-terrain {
+  opacity: .35;
+  mix-blend-mode: multiply;
+}
+
+.service-page-photogrammetry .service-scene-photogrammetry .visual-ring {
+  border-color: rgba(255,255,255,.9);
+  box-shadow:
+    0 0 0 27px rgba(255,255,255,.12),
+    0 0 0 60px rgba(8,120,60,.08);
+}
+
+@keyframes photogrammetry-orbit {
+  to {
+    transform: scale(1.07) translate3d(-.7%,.4%,0);
+  }
+}
+
+/* ==========================================================================
+   TABLET
+   ========================================================================== */
+
+@media(max-width:900px) {
+  .service-page-photogrammetry .service-hero-grid {
+    grid-template-columns: .93fr 1.07fr;
+    gap: 30px;
+  }
+
+  .service-page-photogrammetry .service-hero h1 {
+    font-size: clamp(3.2rem,6.5vw,5rem);
+  }
+
+  .service-page-photogrammetry .service-hero-media > .visual {
+    height: clamp(340px,45vw,450px);
+  }
+
+  .service-page-photogrammetry .service-overview-grid {
+    grid-template-columns: 55px 1fr;
+  }
+
+  .service-page-photogrammetry .service-overview-grid > p {
+    grid-column: 2;
+    margin: 0;
+  }
+
+  .service-page-photogrammetry .service-method-grid {
+    gap: 45px;
+  }
+}
+
+/* ==========================================================================
+   MOBILE — HERO FITS THE VIEWPORT
+   ========================================================================== */
+
+@media(max-width:680px) {
+  .service-page-photogrammetry .service-hero {
+    min-height: calc(100svh - var(--nav-height, 80px));
+    height: auto;
+    justify-content: center;
+  }
+
+  .service-page-photogrammetry .service-hero-grid {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 0;
+    min-height: calc(100svh - var(--nav-height, 80px) - 42px);
+    padding: 28px 0 24px;
+  }
+
+  .service-page-photogrammetry .service-hero-copy {
+    width: 100%;
+    padding-inline: 22px;
+  }
+
+  .service-page-photogrammetry .service-hero .service-breadcrumb {
+    margin-bottom: 20px;
+  }
+
+  .service-page-photogrammetry .service-hero h1 {
+    max-width: 100%;
+    margin: 15px 0;
+    font-size: clamp(2.8rem, 11vw, 4rem);
+    line-height: .98;
+    letter-spacing: -.065em;
+    overflow-wrap: anywhere;
+  }
+
+  .service-page-photogrammetry .service-hero .lead {
+    max-width: 100%;
+    margin-bottom: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .service-page-photogrammetry .service-hero-actions {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .service-page-photogrammetry .service-hero-index {
+    margin-top: 25px;
+    gap: 10px;
+    font-size: 7px;
+  }
+
+  .service-page-photogrammetry .service-hero-media {
+    display: none;
+  }
+
+  .service-page-photogrammetry .service-hero-ruler {
+    min-height: 42px;
+    padding-inline: 20px;
+    font-size: 7px;
+    gap: 8px;
+  }
+
+  .service-page-photogrammetry .service-overview-grid {
+    grid-template-columns: 36px 1fr;
+    gap: 15px;
+  }
+
+  .service-page-photogrammetry .service-overview h2 {
+    font-size: clamp(2.5rem,9vw,3.7rem);
+  }
+
+  .service-page-photogrammetry .service-overview-grid > p {
+    font-size: 13px;
+  }
+
+  .service-page-photogrammetry .service-method-grid {
+    grid-template-columns: 1fr;
+    gap: 33px;
+  }
+
+  .service-page-photogrammetry .service-method-intro h2 {
+    font-size: clamp(2.6rem,9.8vw,4rem);
+  }
+
+  .service-page-photogrammetry .service-step {
+    grid-template-columns: 34px 1fr 18px;
+    gap: 12px;
+    padding: 20px 0;
+  }
+
+  .service-page-photogrammetry .service-step p {
+    font-size: 12px;
+  }
+
+  .service-page-photogrammetry .related-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .service-page-photogrammetry .related-links a {
+    grid-template-columns: 1fr 25px;
+    gap: 11px;
+  }
+
+  .service-page-photogrammetry .related-links span {
+    grid-column: 1 / -1;
+  }
+
+  .service-page-photogrammetry .related-links b {
+    font-size: 1.35rem;
+  }
+
+  .service-page-photogrammetry .related-links small {
+    display: none;
+  }
+}
+
+/* ==========================================================================
+   SMALL MOBILE
+   ========================================================================== */
+
+@media(max-width:380px) {
+  .service-page-photogrammetry .service-hero-copy {
+    padding-inline: 18px;
+  }
+
+  .service-page-photogrammetry .service-hero h1 {
+    font-size: clamp(2.55rem, 10.5vw, 3rem);
+  }
+
+  .service-page-photogrammetry .service-hero .lead {
+    font-size: 13px;
+  }
+
+  .service-page-photogrammetry .service-hero-actions {
+    gap: 10px;
+  }
+
+  .service-page-photogrammetry .service-hero-index {
+    font-size: 6px;
+  }
+}
+
+/* ==========================================================================
+   REDUCED MOTION
+   ========================================================================== */
+
+@media(prefers-reduced-motion:reduce) {
+  .service-page-photogrammetry .service-scene-photogrammetry .visual-image {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,99 @@
+/* ==========================================================================
+   VEMSIO — TLS / MLS Page Styles (scoped under .service-page-tlsmls)
+   ========================================================================== */
+
+.service-page-tlsmls { --service-accent: #075c31; }
+.service-page-tlsmls .service-hero { position:relative; overflow:hidden; background:#f2f6f1; isolation:isolate; }
+.service-page-tlsmls .service-hero::before { position:absolute; inset:0; z-index:-1; background:radial-gradient(ellipse at 80% 45%,rgba(99,125,85,.1),transparent 36%),linear-gradient(120deg,#fff,#f4f6f0); content:''; }
+.service-page-tlsmls .service-hero-grid { display:grid; grid-template-columns:.9fr 1.1fr; align-items:center; gap:clamp(45px,7vw,105px); padding-block:clamp(55px,7vw,98px) clamp(60px,8vw,110px); }
+.service-page-tlsmls .service-hero-copy { position:relative; z-index:2; }
+.service-page-tlsmls .service-hero .service-breadcrumb { margin-bottom:34px; }
+.service-page-tlsmls .service-hero .eyebrow { color:#64776a; }
+.service-page-tlsmls .service-hero .eyebrow::before { background:var(--service-accent); }
+.service-page-tlsmls .service-hero h1 { max-width:720px; margin:22px 0 20px; font-size:clamp(4rem,7.4vw,7.7rem); }
+.service-page-tlsmls .service-hero .lead { max-width:600px; margin-bottom:27px; }
+.service-page-tlsmls .service-hero-actions { display:flex; align-items:center; gap:23px; }
+.service-page-tlsmls .service-hero-index { display:flex; justify-content:space-between; gap:18px; margin-top:clamp(40px,6vh,67px); padding-top:13px; border-top:1px solid rgba(16,34,25,.13); color:#718276; font:8px var(--font-mono); letter-spacing:.12em; }
+.service-page-tlsmls .service-hero-index span:last-child { color:var(--copper-dark); }
+.service-page-tlsmls .service-hero-media { position:relative; min-width:0; padding:10px 18px 25px 0; perspective:1000px; }
+.service-page-tlsmls .service-hero-media > .visual { height:clamp(400px,42vw,560px); min-height:390px; border:9px solid white; box-shadow:0 30px 80px rgba(16,34,25,.15); transform:rotateY(-5deg) rotateZ(1deg); }
+.service-page-tlsmls .service-hero-media > .visual .visual-label { bottom:20px; }
+.service-page-tlsmls .service-media-caption { display:flex; justify-content:space-between; gap:10px; padding:9px 2px 0; color:#708175; font:7px var(--font-mono); letter-spacing:.08em; }
+.service-page-tlsmls .service-media-caption span:first-child { max-width:80%; }
+.service-page-tlsmls .service-media-stamp { position:absolute; z-index:5; right:-5px; bottom:10px; display:grid; place-items:center; gap:2px; width:75px; height:75px; border:1px solid rgba(16,34,25,.13); border-radius:50%; color:#6a7f70; background:#fff; box-shadow:0 10px 25px rgba(16,34,25,.09); transform:rotate(8deg); }
+.service-page-tlsmls .service-media-stamp span { font:6px var(--font-mono); letter-spacing:.13em; }
+.service-page-tlsmls .service-media-stamp b { color:var(--service-accent); font:600 22px var(--font-display); }
+.service-page-tlsmls .service-hero-ruler { display:flex; align-items:center; gap:11px; padding:13px max(44px,calc((100vw - 1320px)/2)); border-top:1px solid rgba(16,34,25,.11); color:#738479; font:8px var(--font-mono); letter-spacing:.1em; }
+.service-page-tlsmls .service-hero-ruler i { width:35px; height:1px; background:var(--service-accent); }
+.service-page-tlsmls .service-hero-ruler span:last-child { margin-left:auto; }
+.service-page-tlsmls .service-overview { padding:clamp(70px,8vw,112px) 0; background:#f7f8f4; }
+.service-page-tlsmls .service-overview-grid { display:grid; grid-template-columns:90px 1fr .72fr; align-items:start; gap:clamp(30px,5vw,75px); }
+.service-page-tlsmls .service-overview-no { padding-top:6px; color:var(--service-accent); font:500 16px var(--font-mono); }
+.service-page-tlsmls .service-overview-no span { color:#819087; font-size:9px; }
+.service-page-tlsmls .service-overview h2 { margin:18px 0 0; font-size:clamp(2.7rem,4.8vw,5rem); }
+.service-page-tlsmls .service-overview h2 em { color:var(--service-accent); font-style:normal; }
+.service-page-tlsmls .service-overview-grid > p { max-width:475px; margin:42px 0 0; color:var(--muted); font-size:14px; line-height:1.85; }
+.service-page-tlsmls .service-method { padding:clamp(75px,9vw,125px) 0; background:#f1f5f0; }
+.service-page-tlsmls .service-method-grid { display:grid; grid-template-columns:.85fr 1.15fr; gap:clamp(50px,9vw,135px); }
+.service-page-tlsmls .service-method-intro h2 { margin:22px 0; font-size:clamp(2.9rem,4.7vw,5.2rem); }
+.service-page-tlsmls .service-method-intro .lead { font-size:14px; }
+.service-page-tlsmls .service-steps { border-top:1px solid rgba(16,34,25,.15); }
+.service-page-tlsmls .service-step { display:grid; grid-template-columns:44px 1fr 22px; align-items:start; gap:17px; padding:23px 0; border-bottom:1px solid rgba(16,34,25,.15); }
+.service-page-tlsmls .service-step:hover { background:linear-gradient(90deg,rgba(99,125,85,.05),transparent); }
+.service-page-tlsmls .service-step-no { padding-top:4px; color:var(--service-accent); font:10px var(--font-mono); }
+.service-page-tlsmls .service-step h3 { margin:0 0 7px; font-size:clamp(1.35rem,2vw,1.8rem); }
+.service-page-tlsmls .service-step p { max-width:540px; margin:0; color:var(--muted); font-size:13px; line-height:1.7; }
+.service-page-tlsmls .step-arrow { margin-top:3px; color:#819087; transition:transform .22s,color .22s; }
+.service-page-tlsmls .service-step:hover .step-arrow { transform:translate(3px,3px); color:var(--service-accent); }
+.service-page-tlsmls .service-related { padding:clamp(75px,9vw,125px) 0; background:white; }
+.service-page-tlsmls .related-heading { display:flex; align-items:end; justify-content:space-between; gap:30px; margin-bottom:35px; }
+.service-page-tlsmls .related-heading h2 { margin:18px 0 0; font-size:clamp(2.7rem,4.6vw,4.8rem); }
+.service-page-tlsmls .related-links { border-top:1px solid rgba(16,34,25,.15); }
+.service-page-tlsmls .related-links a { position:relative; display:grid; grid-template-columns:.9fr 1.2fr 32px 35px; align-items:center; gap:20px; padding:18px 3px; border-bottom:1px solid rgba(16,34,25,.15); transition:padding .25s var(--ease),background .2s; }
+.service-page-tlsmls .related-links a:hover { padding-inline:12px; background:#f7faf6; }
+.service-page-tlsmls .related-links span { color:#718276; font:8px var(--font-mono); letter-spacing:.08em; }
+.service-page-tlsmls .related-links b { font:600 clamp(1.2rem,2.3vw,2rem) var(--font-display); letter-spacing:-.05em; }
+.service-page-tlsmls .related-links i { color:var(--service-accent); font-style:normal; font-size:19px; }
+.service-page-tlsmls .related-links small { color:#839187; font:8px var(--font-mono); }
+
+.service-page-tlsmls .service-scene-tlsmls .visual-image { animation:tlsmls-perspective 18s ease-in-out infinite alternate; }
+.service-page-tlsmls .service-scene-tlsmls .visual-ring { border-color:rgba(255,255,255,.87); box-shadow:0 0 0 24px rgba(8,120,60,.11),0 0 0 53px rgba(255,255,255,.14),0 0 0 88px rgba(8,120,60,.05); animation:tlsmls-scanner-pulse 4s ease-in-out infinite; }
+
+@keyframes tlsmls-scanner-pulse { 50% { box-shadow:0 0 0 36px rgba(8,120,60,.07),0 0 0 73px rgba(255,255,255,.18),0 0 0 112px rgba(8,120,60,.035); } }
+@keyframes tlsmls-perspective { to { transform:scale(1.055) translate3d(-1%,.4%,0); } }
+
+@media(max-width:900px) {
+  .service-page-tlsmls .service-hero-grid { grid-template-columns:.93fr 1.07fr; gap:30px; }
+  .service-page-tlsmls .service-hero-media > .visual { height:clamp(380px,48vw,500px); }
+  .service-page-tlsmls .service-overview-grid { grid-template-columns:55px 1fr; }
+  .service-page-tlsmls .service-overview-grid > p { grid-column:2; margin:0; }
+  .service-page-tlsmls .service-method-grid { gap:45px; }
+}
+@media(max-width:680px) {
+  .service-page-tlsmls .service-hero-grid { grid-template-columns:1fr; gap:28px; padding-block:46px 58px; }
+  .service-page-tlsmls .service-hero .service-breadcrumb { margin-bottom:25px; }
+  .service-page-tlsmls .service-hero h1 { font-size:clamp(3.7rem,12.8vw,5.5rem); }
+  .service-page-tlsmls .service-hero-actions { align-items:flex-start; flex-direction:column; gap:16px; }
+  .service-page-tlsmls .service-hero-index { margin-top:34px; }
+  .service-page-tlsmls .service-hero-media { width:calc(100% - 8px); margin-left:5px; padding-right:13px; }
+  .service-page-tlsmls .service-hero-media > .visual { height:clamp(290px,78vw,430px); min-height:0; transform:none; }
+  .service-page-tlsmls .service-media-stamp { right:-3px; width:62px; height:62px; }
+  .service-page-tlsmls .service-media-stamp b { font-size:18px; }
+  .service-page-tlsmls .service-hero-ruler { padding-inline:20px; font-size:7px; }
+  .service-page-tlsmls .service-overview-grid { grid-template-columns:36px 1fr; gap:15px; }
+  .service-page-tlsmls .service-overview h2 { font-size:clamp(2.5rem,9vw,3.7rem); }
+  .service-page-tlsmls .service-overview-grid > p { font-size:13px; }
+  .service-page-tlsmls .service-method-grid { grid-template-columns:1fr; gap:33px; }
+  .service-page-tlsmls .service-method-intro h2 { font-size:clamp(2.6rem,9.8vw,4rem); }
+  .service-page-tlsmls .service-step { grid-template-columns:34px 1fr 18px; gap:12px; padding:20px 0; }
+  .service-page-tlsmls .service-step p { font-size:12px; }
+  .service-page-tlsmls .related-heading { align-items:flex-start; flex-direction:column; gap:15px; }
+  .service-page-tlsmls .related-links a { grid-template-columns:1fr 25px; gap:11px; }
+  .service-page-tlsmls .related-links span { grid-column:1/-1; }
+  .service-page-tlsmls .related-links b { font-size:1.35rem; }
+  .service-page-tlsmls .related-links small { display:none; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .service-page-tlsmls .service-scene-tlsmls .visual-image,
+  .service-page-tlsmls .service-scene-tlsmls .visual-ring { animation:none!important; }
+}
